@@ -1,0 +1,111 @@
+7503  execve("./parent", ["./parent"], 0x7ffcf7114888 /* 28 vars */) = 0
+7503  brk(NULL)                         = 0x604746dcd000
+7503  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x75d1c83a3000
+7503  access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+7503  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+7503  fstat(3, {st_mode=S_IFREG|0644, st_size=20071, ...}) = 0
+7503  mmap(NULL, 20071, PROT_READ, MAP_PRIVATE, 3, 0) = 0x75d1c839e000
+7503  close(3)                          = 0
+7503  openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+7503  read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+7503  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+7503  fstat(3, {st_mode=S_IFREG|0755, st_size=2125328, ...}) = 0
+7503  pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+7503  mmap(NULL, 2170256, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x75d1c8000000
+7503  mmap(0x75d1c8028000, 1605632, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x75d1c8028000
+7503  mmap(0x75d1c81b0000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1b0000) = 0x75d1c81b0000
+7503  mmap(0x75d1c81ff000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1fe000) = 0x75d1c81ff000
+7503  mmap(0x75d1c8205000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x75d1c8205000
+7503  close(3)                          = 0
+7503  mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x75d1c839b000
+7503  arch_prctl(ARCH_SET_FS, 0x75d1c839b740) = 0
+7503  set_tid_address(0x75d1c839ba10)   = 7503
+7503  set_robust_list(0x75d1c839ba20, 24) = 0
+7503  rseq(0x75d1c839c060, 0x20, 0, 0x53053053) = 0
+7503  mprotect(0x75d1c81ff000, 16384, PROT_READ) = 0
+7503  mprotect(0x60470a62a000, 4096, PROT_READ) = 0
+7503  mprotect(0x75d1c83db000, 8192, PROT_READ) = 0
+7503  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+7503  munmap(0x75d1c839e000, 20071)     = 0
+7503  write(1, "Enter output filename:\n", 23) = 23
+7503  read(0, "Strace.txt\n", 256)      = 11
+7503  pipe2([3, 4], 0)                  = 0
+7503  pipe2([5, 6], 0)                  = 0
+7503  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x75d1c839ba10) = 7571
+7503  close(3 <unfinished ...>
+7571  set_robust_list(0x75d1c839ba20, 24 <unfinished ...>
+7503  <... close resumed>)              = 0
+7571  <... set_robust_list resumed>)    = 0
+7503  close(6 <unfinished ...>
+7571  close(4 <unfinished ...>
+7503  <... close resumed>)              = 0
+7571  <... close resumed>)              = 0
+7503  write(1, "Enter a string (Ctrl+D to end):\n", 32 <unfinished ...>
+7571  close(5 <unfinished ...>
+7503  <... write resumed>)              = 32
+7571  <... close resumed>)              = 0
+7503  read(0,  <unfinished ...>
+7571  dup2(3, 0)                        = 0
+7571  close(3)                          = 0
+7571  dup2(6, 3)                        = 3
+7571  close(6)                          = 0
+7571  openat(AT_FDCWD, "Strace.txt", O_WRONLY|O_CREAT|O_TRUNC, 0644) = 4
+7571  dup2(4, 1)                        = 1
+7571  close(4)                          = 0
+7571  execve("./child", ["./child"], 0x7ffe8e5aea68 /* 28 vars */) = 0
+7571  brk(NULL)                         = 0x5a9245d0d000
+7571  mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7318643c8000
+7571  access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+7571  openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 4
+7571  fstat(4, {st_mode=S_IFREG|0644, st_size=20071, ...}) = 0
+7571  mmap(NULL, 20071, PROT_READ, MAP_PRIVATE, 4, 0) = 0x7318643c3000
+7571  close(4)                          = 0
+7571  openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 4
+7571  read(4, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\220\243\2\0\0\0\0\0"..., 832) = 832
+7571  pread64(4, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+7571  fstat(4, {st_mode=S_IFREG|0755, st_size=2125328, ...}) = 0
+7571  pread64(4, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+7571  mmap(NULL, 2170256, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 4, 0) = 0x731864000000
+7571  mmap(0x731864028000, 1605632, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 4, 0x28000) = 0x731864028000
+7571  mmap(0x7318641b0000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 4, 0x1b0000) = 0x7318641b0000
+7571  mmap(0x7318641ff000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 4, 0x1fe000) = 0x7318641ff000
+7571  mmap(0x731864205000, 52624, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x731864205000
+7571  close(4)                          = 0
+7571  mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7318643c0000
+7571  arch_prctl(ARCH_SET_FS, 0x7318643c0740) = 0
+7571  set_tid_address(0x7318643c0a10)   = 7571
+7571  set_robust_list(0x7318643c0a20, 24) = 0
+7571  rseq(0x7318643c1060, 0x20, 0, 0x53053053) = 0
+7571  mprotect(0x7318641ff000, 16384, PROT_READ) = 0
+7571  mprotect(0x5a922abce000, 4096, PROT_READ) = 0
+7571  mprotect(0x731864400000, 8192, PROT_READ) = 0
+7571  prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+7571  munmap(0x7318643c3000, 20071)     = 0
+7571  read(0,  <unfinished ...>
+7503  <... read resumed>"qwerty\n", 1024) = 7
+7503  write(4, "qwerty\n", 7)           = 7
+7571  <... read resumed>"qwerty\n", 1024) = 7
+7503  write(1, "Enter a string (Ctrl+D to end):\n", 32 <unfinished ...>
+7571  write(3, "Invalid string (must end with '."..., 43 <unfinished ...>
+7503  <... write resumed>)              = 32
+7571  <... write resumed>)              = 43
+7503  read(0,  <unfinished ...>
+7571  write(3, "qwerty", 6)             = 6
+7571  write(3, "\n", 1)                 = 1
+7571  read(0,  <unfinished ...>
+7503  <... read resumed>"", 1024)       = 0
+7503  close(4)                          = 0
+7571  <... read resumed>"", 1024)       = 0
+7503  read(5,  <unfinished ...>
+7571  exit_group(0 <unfinished ...>
+7503  <... read resumed>"Invalid string (must end with '."..., 1024) = 50
+7571  <... exit_group resumed>)         = ?
+7503  write(1, "Invalid string (must end with '."..., 50) = 50
+7503  read(5,  <unfinished ...>
+7571  +++ exited with 0 +++
+7503  <... read resumed>"", 1024)       = 0
+7503  --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=7571, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+7503  close(5)                          = 0
+7503  wait4(7571, NULL, 0, NULL)        = 7571
+7503  exit_group(0)                     = ?
+7503  +++ exited with 0 +++

@@ -1,0 +1,25 @@
+Script started on 2025-12-11 23:31:38+03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="30"]
+[?2004h]0;ivan@Ivan: /mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[01;32mivan@Ivan[00m:[01;34m/mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[00m$ ./parent
+[?2004lEnter output filename:
+result.txt
+Enter a string (Ctrl+D to end):
+qwerty;
+Enter a string (Ctrl+D to end):
+qwert     it's a bad str
+Enter a string (Ctrl+D to end):
+and it is a good str.
+Enter a string (Ctrl+D to end):
+and this is another good str;
+Enter a string (Ctrl+D to end):
+^C
+[?2004h]0;ivan@Ivan: /mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[01;32mivan@Ivan[00m:[01;34m/mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[00m$ [7mstrace -o strace_full.log -f -s 512 ./pa[27m[7mr[27m[7ment[27m[A]0;ivan@Ivan: /mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[01;32mivan@Ivan[00m:[01;34m/mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[00m$ strace -o strace_full.log -f -s 512 ./parent
+[?2004lEnter output filename:
+ot utput.txt
+Enter a string (Ctrl+D to end):
+good str;
+Enter a string (Ctrl+D to end):
+^C
+[?2004h]0;ivan@Ivan: /mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[01;32mivan@Ivan[00m:[01;34m/mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[00m$ exit
+[?2004lexit
+
+Script done on 2025-12-11 23:33:55+03:00 [COMMAND_EXIT_CODE="130"]

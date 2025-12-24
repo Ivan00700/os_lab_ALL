@@ -8,7 +8,7 @@
 #include <stdlib.h>
 #include <errno.h>
 
-#define BUF_SIZE 1024 // хренова туча байт чтобы читать когда будем вводить строки
+#define BUF_SIZE 1024
 
 int main() {
     char filename[256];

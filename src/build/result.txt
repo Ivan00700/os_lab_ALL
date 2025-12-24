@@ -1,0 +1,3 @@
+qwerty;
+and it is a good str.
+and this is another good str;

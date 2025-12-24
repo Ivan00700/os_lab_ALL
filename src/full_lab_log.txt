@@ -1,0 +1,26 @@
+Script started on 2025-12-11 23:28:05+03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="120" LINES="30"]
+[?2004h]0;ivan@Ivan: /mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src[01;32mivan@Ivan[00m:[01;34m/mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src[00m$ cd build
+[?2004l[?2004h]0;ivan@Ivan: /mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[01;32mivan@Ivan[00m:[01;34m/mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[00m$ male[K[Kke
+[?2004lmake[2]: Warning: File 'CMakeFiles/parent.dir/compiler_depend.make' has modification time 0.29 s in the future
+[ 25%] [32mBuilding C object CMakeFiles/parent.dir/parent.c.o[0m
+[ 50%] [32m[1mLinking C executable parent[0m
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 50%] Built target parent
+make[2]: Warning: File 'CMakeFiles/child.dir/compiler_depend.make' has modification time 0.3 s in the future
+make[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[100%] Built target child
+[?2004h]0;ivan@Ivan: /mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[01;32mivan@Ivan[00m:[01;34m/mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[00m$ [7mls -l ~/os_lab_01/src[27mls -l ~/os_lab_01/src
+[?2004lls: cannot access '/home/ivan/os_lab_01/src': No such file or directory
+[?2004h]0;ivan@Ivan: /mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[01;32mivan@Ivan[00m:[01;34m/mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[00m$ ды[K[Kls -l
+[?2004ltotal 64
+-rwxrwxrwx 1 ivan ivan 12829 Oct 24 00:26 [0m[01;32mCMakeCache.txt[0m
+drwxrwxrwx 1 ivan ivan  4096 Dec 11 23:29 [34;42mCMakeFiles[0m
+-rwxrwxrwx 1 ivan ivan  6487 Oct 24 00:26 [01;32mMakefile[0m
+-rwxrwxrwx 1 ivan ivan 16096 Oct 24 00:26 [01;32mchild[0m
+-rwxrwxrwx 1 ivan ivan  1746 Oct 24 00:26 [01;32mcmake_install.cmake[0m
+-rwxrwxrwx 1 ivan ivan    15 Oct 24 00:26 [01;32moutput.txt[0m
+-rwxrwxrwx 1 ivan ivan 16528 Dec 11 23:29 [01;32mparent[0m
+[?2004h]0;ivan@Ivan: /mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[01;32mivan@Ivan[00m:[01;34m/mnt/c/Users/Иван/Documents/Операционные_Системы/os_lab_01/src/build[00m$ [?2004l
+exit
+
+Script done on 2025-12-11 23:31:24+03:00 [COMMAND_EXIT_CODE="0"]
